@@ -1,0 +1,2 @@
+# gamesguard-config
+123
